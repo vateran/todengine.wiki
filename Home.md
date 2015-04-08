@@ -50,7 +50,7 @@ TodEngine 에서는 2개의 스크립트 언어를 지원합니다. Python 과 L
 Python 은 대단히 방대한 양의 라이브러리를 갖고 있습니다. 이는 Tool-Oriented Dev 에서 빠른 툴 개발을 할 때 유용합니다.
 Lua 는 굉장히 빠른 스크립트 언어입니다. 근래(?)에 Lua는 LuaJIT이 나오면서 더 빨라졌습니다. 우리는 LuaJIT을 사용하여 Swift따위를 배우지 않아도 빠른 프로토타이핑 및 게임 개발을 할 수 있습니다. 단... Lua를 배워야 겠네요? ㅜ_ㅜ
 
-# Serialization
+## Serialization
 Reflection 아키텍쳐가 TodEngine의 가장 하단 레이어부터 지원되기 때문에 객체 Serialization/Deserialization 이 매우 자연스럽게 지원됩니다. 형태는 json, xml, binary 입니다. 장점은 이러한 기능이 C++에서 지원된다는 것입니다. ^_^
 다음과 같은 코드를 사용할 수 있습니다.
 >     Serialization s;
