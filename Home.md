@@ -36,10 +36,13 @@ Reflection 은 객체의 속성 및 메서드를 실시간에 조회 및 엑세�
 TodEngine 에서는 Reflection 을 Editor에서 적극 활용하여 Unity 의 Inspector 와 유사한 기능을 제공합니다.
 Unity 와 다른점은 C++을 사용한다는 것이지요. ^_^
 C++ 에서 다음과 같은 코드를 사용할 수 있습니다.
-    `auto node1 = Kernel::instance()->create("Node");
-    //property 조회`
-    auto hp_prop = node1->findProperty("hp");`
-    hp_prop->fromString(node1, "10");`
+>      auto node1 = Kernel::instance()->create("Node");
+>      //property 조회
+>      auto hp_prop = node1->findProperty("hp");
+>      hp_prop->fromString(node1, "10");
+>      //method 조회
+>      auto attack_method = node1->findMethod("attack");
+>      attack_method->invoke(node1);
 
 
 
